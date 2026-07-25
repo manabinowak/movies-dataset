@@ -58,7 +58,8 @@ chart = (
     .mark_line()
     .encode(
         x=alt.X("year:N", title="Year"),
-        y=alt.Y("gross:Q", title="Gross earnings ($)"),
+        # y=alt.Y("gross:Q", title="Gross earnings ($)"),
+        y=alt.Y("popularity:P", title="popularity"),
         color="genre:N",
     )
     .properties(height=320)
